@@ -1,0 +1,455 @@
+{
+  "name": "Mimi Gift",
+  "wa": "201080310043",
+  "ann": "SALE",
+  "about": "Hbd MALAKKKK \n\nهغير الوصف بعدين",
+  "cats": [
+    {
+      "n": "ملابس"
+    },
+    {
+      "n": "ورد بوكيه"
+    },
+    {
+      "n": "اكسسوارات"
+    },
+    {
+      "n": "هيلو كيتي"
+    }
+  ],
+  "zones": [
+    {
+      "n": "بيروت",
+      "p": 3
+    },
+    {
+      "n": "جبل لبنان",
+      "p": 4
+    },
+    {
+      "n": "الشمال",
+      "p": 5
+    },
+    {
+      "n": "الجنوب",
+      "p": 5
+    },
+    {
+      "n": "البقاع",
+      "p": 5
+    }
+  ],
+  "boxes": [
+    {
+      "n": "بوكس صغير",
+      "p": 2
+    },
+    {
+      "n": "بوكس وسط",
+      "p": 4
+    },
+    {
+      "n": "بوكس كبير",
+      "p": 6
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "n": "بوكيه ورد وردي",
+      "c": "ورد بوكيه",
+      "p": 18,
+      "o": 14,
+      "until": "2027-01-31",
+      "d": "بوكيه ورد طبيعي بتغليف وردي حلو.",
+      "e": "💐",
+      "cl": [
+        {
+          "n": "ازرق",
+          "h": "#0000ff",
+          "img": "",
+          "qty": "0"
+        },
+        {
+          "n": "pink",
+          "h": "#ff9fcd",
+          "img": "",
+          "qty": ""
+        },
+        {
+          "n": "اصفر",
+          "h": "#ffff00",
+          "img": "",
+          "qty": ""
+        }
+      ],
+      "img": ""
+    },
+    {
+      "id": "2",
+      "n": "Test 2",
+      "c": "اكسسوارات",
+      "p": 4,
+      "o": 1.5,
+      "until": "",
+      "d": "توكة فيونكة ناعمة.",
+      "e": "🎀"
+    },
+    {
+      "id": "3",
+      "n": "بيجامة هيلو كيتي Test",
+      "c": "هيلو كيتي",
+      "p": 22,
+      "o": 0,
+      "until": "",
+      "d": "بيجامة قطن مريحة.",
+      "e": "🐱"
+    },
+    {
+      "id": "4",
+      "n": "كوب كيوت Test",
+      "c": "حاجات بنات",
+      "p": 7,
+      "o": 5,
+      "until": "2026-12-12",
+      "d": "كوب سيراميك بتصميم لطيف.",
+      "e": "☕",
+      "img": "",
+      "qty": "3"
+    },
+    {
+      "id": "5",
+      "n": "هودي بينك Test",
+      "c": "ملابس",
+      "p": 28,
+      "o": 0,
+      "until": "",
+      "d": "هودي وردي دافي.",
+      "e": "👚"
+    },
+    {
+      "id": "6",
+      "n": "سلسلة قلب Test",
+      "c": "اكسسوارات",
+      "p": 7,
+      "o": 5,
+      "until": "2027-01-15",
+      "d": "سلسلة قلب فضي صغيرة.",
+      "e": "💖",
+      "qty": 0
+    }
+  ],
+  "bf": "Pacifico",
+  "h2": "Hbd Malak",
+  "tx": {
+    "sub": "HBD MALAAAAAAAKKKKK",
+    "cart": "Cart",
+    "add": "Add To Cart",
+    "ph": "Search",
+    "hb": "! SHOP NAW",
+    "offer": "View",
+    "sold": "Sold Out",
+    "send": "Send To WhatsApp"
+  },
+  "bn": [],
+  "bs": "27",
+  "bt": "1",
+  "sf": "Dancing Script",
+  "ss": "20",
+  "st": {
+    "ar": "1",
+    "w": "130",
+    "r": "33",
+    "c1": "#ff9cc6",
+    "c2": "#ff9cc6",
+    "hh": "120",
+    "fit": "contain",
+    "hc1": "#fe90b6",
+    "hc2": "#fe95cf",
+    "bg": "#fffdf9",
+    "bg2": "#ffebf2",
+    "pt": "hearts",
+    "pc": "#ffb8d7",
+    "ps": "21",
+    "tc": "#4a2c2a"
+  },
+  "sc": "#1e00ff",
+  "hide": {
+    "bg": ""
+  },
+  "bc": "#fa0000",
+  "suplbl": "WhatsApp",
+  "em": "",
+  "h1": "NEW COLLECTION",
+  "fall": "",
+  "cs": {
+    "ann": {
+      "c": "#ffffff",
+      "bg": "#ff9cc6",
+      "f": "Playfair Display",
+      "s": "12"
+    },
+    "tp": {
+      "c": "#ff4d9a",
+      "f": "Playfair Display"
+    },
+    "chips": {
+      "c": "#ffffff",
+      "bd": "#ff00a2",
+      "bg": "#ff9cc6"
+    },
+    "card": {
+      "bg": "#ffffff",
+      "bd": "#ffebf2"
+    },
+    "cname": {
+      "c": "#000000",
+      "f": "Lemonada"
+    },
+    "cprice": {
+      "c": "#000000",
+      "s": "16"
+    },
+    "cold": {
+      "c": "#ff0000",
+      "s": "10"
+    },
+    "cbtn": {
+      "c": "#ffffff",
+      "bg": "#e6007e",
+      "f": "Playfair Display"
+    },
+    "tag": {
+      "c": "#ffffff",
+      "bg": "#e6007e",
+      "f": ""
+    },
+    "fn": {
+      "c": "#ff0088",
+      "s": "20",
+      "f": "Playfair Display"
+    },
+    "rc": {
+      "bg": "#fffdf9",
+      "bd": "#ffd1e2"
+    },
+    "rt": {
+      "c": "#000000",
+      "f": "Bubblegum Sans"
+    },
+    "brand": {
+      "c": "#ff5291",
+      "f": "Sacramento",
+      "s": "33"
+    },
+    "sub": {
+      "c": "#fe2a78",
+      "f": "Fredoka"
+    },
+    "hert": {
+      "c": "#ffffff",
+      "s": "58",
+      "f": "Sacramento"
+    },
+    "herop": {
+      "c": "#ffffff",
+      "f": "Great Vibes",
+      "s": "33"
+    },
+    "mq": {
+      "f": "Pacifico"
+    },
+    "lkb": {
+      "s": "10"
+    },
+    "abt": {
+      "s": "31",
+      "f": "Playfair Display",
+      "c": "#000000"
+    },
+    "ta": {
+      "c": "#000000"
+    },
+    "tc": {
+      "c": "#000000"
+    },
+    "tile": {
+      "bg": "#ffffff",
+      "c": "#ff0088",
+      "bd": "#ff006f"
+    },
+    "bot": {
+      "bg": "#ffffff"
+    },
+    "sr": {
+      "f": "Playfair Display",
+      "c": "#ffffff",
+      "bg": "#ff0000",
+      "s": "8"
+    }
+  },
+  "pm": [
+    {
+      "n": "Whish Money",
+      "p": 0,
+      "u": "",
+      "v": "+961 3 772 365",
+      "logo": ""
+    }
+  ],
+  "lk": [
+    {
+      "n": "Instagram",
+      "p": 0,
+      "u": "https://www.instagram.com/mimi_gift_11?dmpr=MWpqZHV3NGh0MW9peA=="
+    },
+    {
+      "n": "Tiktok",
+      "p": 0,
+      "u": "https://www.tiktok.com/@meme.gift0?_r=1&_t=ZS-9C4tnLaWTc0"
+    }
+  ],
+  "themes": [
+    {
+      "id": "orig",
+      "n": "الأصلي",
+      "d": {
+        "st": {
+          "ar": "1",
+          "w": "130",
+          "r": "33",
+          "c1": "#ff9cc6",
+          "c2": "#ff9cc6",
+          "hh": "120",
+          "fit": "contain",
+          "hc1": "#fe90b6",
+          "hc2": "#fe95cf",
+          "bg": "#fffdf9",
+          "bg2": "#ffebf2",
+          "pt": "hearts",
+          "pc": "#ffb8d7",
+          "ps": "21",
+          "tc": "#4a2c2a"
+        },
+        "cs": {
+          "ann": {
+            "c": "#ffffff",
+            "bg": "#ff9cc6",
+            "f": "Playfair Display",
+            "s": "12"
+          },
+          "tp": {
+            "c": "#ff4d9a",
+            "f": "Playfair Display"
+          },
+          "chips": {
+            "c": "#ffffff",
+            "bd": "#ff00a2",
+            "bg": "#ff9cc6"
+          },
+          "card": {
+            "bg": "#ffffff",
+            "bd": "#ffebf2"
+          },
+          "cname": {
+            "c": "#000000",
+            "f": "Lemonada"
+          },
+          "cprice": {
+            "c": "#000000",
+            "s": "16"
+          },
+          "cold": {
+            "c": "#ff0000",
+            "s": "10"
+          },
+          "cbtn": {
+            "c": "#ffffff",
+            "bg": "#e6007e",
+            "f": "Playfair Display"
+          },
+          "tag": {
+            "c": "#ffffff",
+            "bg": "#e6007e",
+            "f": ""
+          },
+          "fn": {
+            "c": "#ff0088",
+            "s": "20",
+            "f": "Playfair Display"
+          },
+          "rc": {
+            "bg": "#fffdf9",
+            "bd": "#ffd1e2"
+          },
+          "rt": {
+            "c": "#000000",
+            "f": "Bubblegum Sans"
+          },
+          "brand": {
+            "c": "#ff5291",
+            "f": "Sacramento",
+            "s": "33"
+          },
+          "sub": {
+            "c": "#fe2a78",
+            "f": "Fredoka"
+          },
+          "hert": {
+            "c": "#ffffff",
+            "s": "58",
+            "f": "Sacramento"
+          },
+          "herop": {
+            "c": "#ffffff",
+            "f": "Great Vibes",
+            "s": "33"
+          },
+          "mq": {
+            "f": "Pacifico"
+          },
+          "lkb": {
+            "s": "10"
+          },
+          "abt": {
+            "s": "31",
+            "f": "Playfair Display",
+            "c": "#000000"
+          },
+          "ta": {
+            "c": "#000000"
+          },
+          "tc": {
+            "c": "#000000"
+          },
+          "tile": {
+            "bg": "#ffffff",
+            "c": "#ff0088",
+            "bd": "#ff006f"
+          },
+          "bot": {
+            "bg": "#ffffff"
+          },
+          "sr": {
+            "f": "Playfair Display",
+            "c": "#ffffff",
+            "bg": "#ff0000",
+            "s": "8"
+          }
+        },
+        "em": "",
+        "fall": "",
+        "bf": "Pacifico",
+        "bs": "27",
+        "bc": "#fa0000",
+        "bt": "1",
+        "sf": "Dancing Script",
+        "ss": "20",
+        "sc": "#1e00ff",
+        "hide": {
+          "bg": ""
+        }
+      }
+    }
+  ]
+}
